@@ -8,7 +8,7 @@ In production, the Express server serves the compiled React (`client/dist`) buil
 
 ## Live Demo
 
-- **Live App (Render):** _Pending deployment — will be added once deployed._
+- **Live App (Render):** [https://ashish-task34.onrender.com](https://ashish-task34.onrender.com)
 
 ---
 
@@ -130,6 +130,11 @@ npm run build --prefix client
 npm start --prefix server
 ```
 Then open `http://localhost:5000`.
+
+### 5. Render Single Web Service Configuration
+- **Build Command:** `npm install --prefix server && npm install --prefix client --include=dev && npm run build --prefix client`
+- **Start Command:** `npm start --prefix server`
+- **Environment Variables:** `MONGODB_URI`, `NODE_ENV=production`
 
 ---
 
